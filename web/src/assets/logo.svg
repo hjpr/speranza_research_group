@@ -1,0 +1,10 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Clean, geometric Hexagon representing stability and structure -->
+  <path d="M50 5 L93.3013 30 V80 L50 105 L6.69873 80 V30 L50 5Z" stroke="#E0E0E0" stroke-width="2" fill="none" opacity="0.8"/>
+  
+  <!-- Inner "Seed" / Core element - geometric diamond -->
+  <rect x="50" y="50" width="20" height="20" transform="translate(-10, -10) rotate(45 10 10)" fill="#4ADE80" opacity="0.9"/>
+  
+  <!-- Subtle tech accents -->
+  <circle cx="50" cy="50" r="30" stroke="#4ADE80" stroke-width="0.5" stroke-dasharray="4 4" opacity="0.5"/>
+</svg>

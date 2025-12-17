@@ -1,0 +1,223 @@
+{
+  "main": {
+    "id": "7f43e0462c42a6b3",
+    "type": "split",
+    "children": [
+      {
+        "id": "eaa9af60f45edd69",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "325f44d6e83f04ee",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8e9263dcf2b7f4d1",
+    "type": "split",
+    "children": [
+      {
+        "id": "82cf9a0215a05a13",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6ec139b45049b95a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "50364bfc4b2ae909",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "4640c32f678b8ac7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "83fda50a457f812c",
+    "type": "split",
+    "children": [
+      {
+        "id": "89bcc51497545cc5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "745c57bf492e92b8",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "4157b639353ae671",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "0aa2c077cabe64ce",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "3b18f4739f86c743",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "2706dfa597c2a0d7",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "6ec139b45049b95a",
+  "lastOpenFiles": [
+    "server/database.sqlite-journal",
+    "server/database.sqlite",
+    "server/index.js",
+    "server/package-lock.json",
+    "server/node_modules/sqlite3/build/Release/node_sqlite3.node",
+    "server/node_modules/sqlite3/build/Release",
+    "server/node_modules/sqlite3/build",
+    "server/node_modules/sqlite3/README.md",
+    "server/node_modules/sqlite3/package.json",
+    "server/node_modules/sqlite3/lib/trace.js",
+    "server/node_modules/sqlite3/lib/sqlite3.js",
+    "server/node_modules/sqlite3/lib/sqlite3.d.ts",
+    "server/node_modules/tar/node_modules/minipass/README.md",
+    "server/node_modules/encoding/node_modules/iconv-lite/README.md",
+    "server/node_modules/encoding/node_modules/iconv-lite/Changelog.md",
+    "server/node_modules/make-fetch-happen/node_modules/negotiator/README.md",
+    "server/node_modules/make-fetch-happen/node_modules/negotiator/HISTORY.md",
+    "server/node_modules/vary/HISTORY.md",
+    "server/node_modules/vary/README.md",
+    "server/node_modules/cors/README.md",
+    "server/node_modules/tar-fs/node_modules/chownr/README.md",
+    "server/node_modules/cors/HISTORY.md",
+    "server/node_modules/cors/CONTRIBUTING.md",
+    "server/node_modules/nodemon/README.md",
+    "server/node_modules/finalhandler/README.md",
+    "server/node_modules/finalhandler/HISTORY.md",
+    "server/node_modules/object-assign/readme.md",
+    "server/node_modules/express/Readme.md",
+    "server/node_modules/accepts/README.md",
+    "server/node_modules/accepts/HISTORY.md",
+    "server/node_modules/content-type/README.md",
+    "server/node_modules/content-type/HISTORY.md",
+    "server/node_modules/cookie-signature/Readme.md",
+    "server/node_modules/cookie-signature/History.md",
+    "server/node_modules/body-parser/README.md",
+    "server/node_modules/content-disposition/README.md",
+    "server/node_modules/unique-filename/coverage/sort-arrow-sprite.png",
+    "server/node_modules/retry/equation.gif",
+    "web/src/assets/logo.svg",
+    "web/src/assets/react.svg",
+    "web/public/vite.svg"
+  ]
+}

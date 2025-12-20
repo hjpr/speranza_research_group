@@ -1,8 +1,8 @@
 import React from 'react';
 import { Reshaped, View } from 'reshaped';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import DemoPage from './components/DemoPage';
-import AdminPage from './components/AdminPage';
+import DemoPage from './pages/DemoPage';
+import AdminPage from './pages/AdminPage';
 import 'reshaped/themes/reshaped/theme.css'; // Import default theme
 import './index.css';
 

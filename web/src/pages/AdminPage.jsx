@@ -553,19 +553,6 @@ const AdminPage = () => {
                                                     </View>
                                                 )}
                                             </Tooltip>
-                                            {!!item.seed_value && (
-                                                <>
-                                                    <View width="1px" height="12px" backgroundColor="neutral-faded" />
-                                                    <Tooltip text="Seeds">
-                                                        {(attributes) => (
-                                                            <View attributes={attributes} direction="row" gap={1} align="center">
-                                                                <Sprout size={14} color="gray" />
-                                                                <Text variant="caption-1" color="neutral-faded">{item.seed_value}</Text>
-                                                            </View>
-                                                        )}
-                                                    </Tooltip>
-                                                </>
-                                            )}
                                         </View>
 
                                     </View>
@@ -607,7 +594,6 @@ const AdminPage = () => {
                         justify="center"
                         padding={10}
                     >
-                        // Fits inside overlay to give us padding
                         <View
                             width="600px"
                             maxWidth="100%"
